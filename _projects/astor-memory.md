@@ -5,7 +5,7 @@ order: 1
 description: >-
   Cross-platform memory matching game featuring fantasy creatures called Astors.
   Built with Kotlin Multiplatform and Compose Multiplatform for Android and iOS.
-  Available on Google Play.
+  Available on Google Play and the App Store.
 stack:
   - Android
   - iOS
